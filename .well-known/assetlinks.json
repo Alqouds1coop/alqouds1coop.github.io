@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.alqouds.coop",
+    "sha256_cert_fingerprints": ["D8:CC:E2:2E:3D:33:69:C5:12:B5:FB:A7:6C:CF:E8:5C:4E:0F:5E:DC:41:84:53:D8:D3:5F:C9:14:34:56:8A:B6"]
+  }
+}]
